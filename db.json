@@ -49,6 +49,14 @@
       "fullName": "Dani Nate",
       "email": "dani.nate@example.com",
       "password": "pw123"
+    },
+    {
+      "id": "71b1b962-31cb-401d-ba4c-0576bd23cd9a",
+      "fullName": "Shaggy Hill",
+      "firstName": "Shaggy",
+      "lastName": "Hill",
+      "email": "shaggy@hill.com",
+      "password": "pw123"
     }
   ],
   "requests": [
@@ -184,9 +192,9 @@
       "eceId": "ece_3",
       "centreName": "Daddy Day Care",
       "eceName": "Dani Nate",
-      "status": "Accepted",
+      "status": "Cancelled",
       "createdAt": "2025-10-04T18:41:43.822Z",
-      "updatedAt": "2025-10-04T18:42:29.518Z",
+      "updatedAt": "2025-10-04T18:51:04.320Z",
       "message": "Let's celebrate our app!",
       "date": "2025-10-04",
       "startTime": "19:00",

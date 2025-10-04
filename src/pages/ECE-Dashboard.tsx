@@ -19,7 +19,7 @@ export default function ECEDashboard() {
       <h2>ECE Dashboard for {user.fullName}</h2>
 
       {requests.length === 0 ? (
-        <p>No requests yet. 🎉</p>
+        <p>No requests available at this time.</p>
       ) : (
         <ul>
           {requests.map((req) => (
