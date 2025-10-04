@@ -19,27 +19,9 @@
       "password": "pw123"
     },
     {
-      "id": "29aee19c-e62a-46d1-a9c0-04c28925ef3e",
-      "name": "Days",
-      "email": "days@days.com",
-      "password": "days"
-    },
-    {
-      "id": "43ff1ead-d346-4734-87dc-a3cbaa218724",
-      "name": "Little Feet",
-      "email": "little@feet.com",
-      "password": "pw123"
-    },
-    {
-      "id": "1e430fda-c407-410e-a927-0d3e058892fa",
-      "name": "Lil Feet",
-      "email": "admin@lilfeet.com",
-      "password": "pw123"
-    },
-    {
-      "id": "ded94fbc-0b24-422f-a11e-ce33c0f979e9",
-      "name": "Little Paws",
-      "email": "paws@paws.com",
+      "id": "8e41e846-0e42-4a4a-9202-ee0a6443373b",
+      "name": "Daddy Day Care",
+      "email": "admin@ddc.com",
       "password": "pw123"
     }
   ],
@@ -63,178 +45,152 @@
     {
       "id": "ece_3",
       "firstName": "Dani",
-      "lastName": "Lukey",
-      "fullName": "Dani Lukey",
-      "email": "dani@danidaycare.com",
-      "password": "pw123"
-    },
-    {
-      "id": "a5c43835-bc55-4185-93dd-5e80a125fa47",
-      "fullName": "Daniela M",
-      "firstName": "Daniela",
-      "lastName": "M",
-      "email": "dani@m.com",
-      "password": "pw123"
-    },
-    {
-      "id": "138287f8-ef23-416c-9aad-baf8c0cfa41a",
-      "fullName": "Dani M",
-      "firstName": "Dani",
-      "lastName": "M",
-      "email": "dani@dani.com",
+      "lastName": "Nate",
+      "fullName": "Dani Nate",
+      "email": "dani.nate@example.com",
       "password": "pw123"
     }
   ],
   "requests": [
     {
-      "id": "req_1",
+      "id": "req_100",
       "centreId": "centre_1",
-      "eceId": "ece_1",
-      "status": "Accepted",
-      "createdAt": "2025-09-26T15:00:00.000Z",
-      "message": "Can you cover a morning shift tomorrow?",
-      "date": "2025-09-27",
       "centreName": "Bright Start Childcare",
-      "eceName": "Alice Johnson"
-    },
-    {
-      "id": "req_7",
-      "centreId": "centre_1",
       "eceId": "ece_1",
-      "status": "Declined",
-      "createdAt": "2025-09-25T09:00:00.000Z",
-      "message": "Can you cover a morning shift tomorrow?",
-      "centreName": "Bright Start Childcare Centre",
       "eceName": "Alice Johnson",
-      "updatedAt": "2025-10-02T16:04:33.410Z"
-    },
-    {
-      "id": "req_2",
-      "centreId": "centre_1",
-      "eceId": "ece_2",
-      "status": "Cancelled",
-      "createdAt": "2025-09-20T08:30:00.000Z",
-      "message": "Need coverage for the afternoon shift.",
-      "centreName": "Bright Start Childcare Centre",
-      "eceName": "Dani Jeep",
-      "updatedAt": "2025-10-02T16:04:48.537Z"
-    },
-    {
-      "id": "req_3",
-      "centreId": "centre_2",
-      "eceId": "ece_1",
-      "status": "Declined",
-      "createdAt": "2025-09-18T13:15:00.000Z",
-      "message": "Looking for help next Monday.",
-      "centreName": "Little Hands Montessori Academy",
-      "eceName": "Alice Johnson"
-    },
-    {
-      "id": "req_4",
-      "centreId": "centre_2",
-      "eceId": "ece_2",
-      "status": "Accepted",
-      "createdAt": "2025-09-26T10:00:00.000Z",
-      "message": "Can you cover an evening shift tonight?",
-      "centreName": "Little Hands Montessori Academy",
-      "eceName": "Dani Jeep",
-      "updatedAt": "2025-10-01T17:47:22.838Z"
-    },
-    {
-      "id": "0e667ab6-bdd6-47ab-b28a-9184d0b62201",
-      "centreId": "centre_1",
-      "eceId": "ece_1",
-      "status": "Declined",
-      "createdAt": "2025-10-02T16:09:18.216Z",
-      "updatedAt": "2025-10-02T17:14:51.363Z",
-      "message": "Request from Bright Start Childcare",
-      "date": "2025-10-02"
-    },
-    {
-      "id": "c235982b-5b74-44d7-bf13-742ec87409ed",
-      "centreId": "centre_1",
-      "eceId": "ece_2",
       "status": "Pending",
-      "createdAt": "2025-10-02T16:09:25.898Z",
-      "updatedAt": "2025-10-02T16:09:25.898Z",
-      "message": "Request from Bright Start Childcare",
-      "date": "2025-10-02"
+      "createdAt": "2025-10-04T09:00:00.000Z",
+      "updatedAt": "2025-10-04T09:00:00.000Z",
+      "message": "Morning shift help needed",
+      "date": "2025-10-06",
+      "startTime": "08:00",
+      "endTime": "12:00"
     },
     {
-      "id": "afb37fdd-bf98-480f-8085-add9ec4a984d",
+      "id": "req_101",
       "centreId": "centre_1",
-      "eceId": "ece_3",
-      "status": "Declined",
-      "createdAt": "2025-10-02T16:09:30.441Z",
-      "updatedAt": "2025-10-02T16:18:25.560Z",
-      "message": "Request from Bright Start Childcare",
-      "date": "2025-10-02"
-    },
-    {
-      "id": "7de8c41c-1e31-4d9d-90f2-8f0bfd021226",
-      "centreId": "centre_1",
-      "eceId": "ece_3",
-      "status": "Declined",
-      "createdAt": "2025-10-02T16:11:20.847Z",
-      "updatedAt": "2025-10-02T16:18:27.474Z",
-      "message": "Request from Bright Start Childcare",
-      "date": "2025-10-02"
-    },
-    {
-      "id": "3dab3b0f-a29b-4b7c-93d1-16b4c97e10eb",
-      "centreId": "centre_1",
-      "eceId": "ece_3",
-      "status": "Cancelled",
-      "createdAt": "2025-10-02T17:20:18.401Z",
-      "updatedAt": "2025-10-02T17:42:04.290Z",
-      "message": "We'd love to have you on Monday! ",
-      "date": "2025-10-06"
-    },
-    {
-      "id": "bf40764b-a7cc-494a-932a-d15806df9bed",
-      "centreId": "centre_1",
-      "eceId": "ece_3",
-      "status": "Pending",
-      "createdAt": "2025-10-02T17:44:20.753Z",
-      "updatedAt": "2025-10-02T17:44:20.753Z",
-      "message": "Request from Bright Start Childcare",
-      "date": "2025-10-10"
-    },
-    {
-      "id": "73f1c23f-292c-4285-8bbc-f6858a2c8552",
-      "centreId": "43ff1ead-d346-4734-87dc-a3cbaa218724",
-      "eceId": "a5c43835-bc55-4185-93dd-5e80a125fa47",
+      "centreName": "Bright Start Childcare",
+      "eceId": "ece_2",
+      "eceName": "Bob Martinez",
       "status": "Accepted",
-      "createdAt": "2025-10-02T18:19:09.263Z",
-      "updatedAt": "2025-10-02T18:19:38.553Z",
-      "message": "Request from Little Feet",
-      "date": "2025-10-02",
-      "startTime": "09:00",
+      "createdAt": "2025-10-02T10:00:00.000Z",
+      "updatedAt": "2025-10-02T11:00:00.000Z",
+      "message": "Covering afternoon shift",
+      "date": "2025-10-05",
+      "startTime": "13:00",
       "endTime": "17:00"
     },
     {
-      "id": "452de048-8344-4456-a2ff-10c3dd9eb5e4",
-      "centreId": "ded94fbc-0b24-422f-a11e-ce33c0f979e9",
-      "eceId": "138287f8-ef23-416c-9aad-baf8c0cfa41a",
-      "status": "Pending",
-      "createdAt": "2025-10-02T18:25:34.317Z",
-      "updatedAt": "2025-10-02T18:25:34.317Z",
-      "message": "Request from Little Paws, hi babes",
-      "date": "2025-10-02",
-      "startTime": "09:00",
-      "endTime": "17:00"
-    },
-    {
-      "id": "7c3977db-5cb1-4890-88ef-522496c404d9",
-      "centreId": "centre_1",
-      "eceId": "138287f8-ef23-416c-9aad-baf8c0cfa41a",
-      "status": "Pending",
-      "createdAt": "2025-10-03T02:44:06.663Z",
-      "updatedAt": "2025-10-03T02:44:06.663Z",
-      "message": "Can you work tomorrow morning at 9am?",
+      "id": "req_102",
+      "centreId": "centre_2",
+      "centreName": "Happy Kids Academy",
+      "eceId": "ece_3",
+      "eceName": "Dani Nate",
+      "status": "Declined",
+      "createdAt": "2025-09-29T12:00:00.000Z",
+      "updatedAt": "2025-10-01T12:00:00.000Z",
+      "message": "Evening shift declined",
       "date": "2025-10-03",
+      "startTime": "16:00",
+      "endTime": "20:00"
+    },
+    {
+      "id": "req_103",
+      "centreId": "centre_2",
+      "centreName": "Happy Kids Academy",
+      "eceId": "ece_1",
+      "eceName": "Alice Johnson",
+      "status": "Cancelled",
+      "createdAt": "2025-10-01T08:30:00.000Z",
+      "updatedAt": "2025-10-02T09:30:00.000Z",
+      "message": "Cancelled due to schedule change",
+      "date": "2025-10-04",
       "startTime": "09:00",
-      "endTime": "17:00"
+      "endTime": "13:00"
+    },
+    {
+      "id": "req_104",
+      "centreId": "centre_3",
+      "centreName": "Little Hands Montessori Academy",
+      "eceId": "ece_2",
+      "eceName": "Bob Martinez",
+      "status": "Pending",
+      "createdAt": "2025-10-03T07:45:00.000Z",
+      "updatedAt": "2025-10-03T07:45:00.000Z",
+      "message": "Need substitute for math class",
+      "date": "2025-10-07",
+      "startTime": "10:00",
+      "endTime": "14:00"
+    },
+    {
+      "id": "req_105",
+      "centreId": "centre_3",
+      "centreName": "Little Hands Montessori Academy",
+      "eceId": "ece_3",
+      "eceName": "Dani Nate",
+      "status": "Accepted",
+      "createdAt": "2025-09-28T16:30:00.000Z",
+      "updatedAt": "2025-09-29T16:45:00.000Z",
+      "message": "Special activity coverage accepted",
+      "date": "2025-10-08",
+      "startTime": "09:00",
+      "endTime": "15:00"
+    },
+    {
+      "id": "req_106",
+      "centreId": "8e41e846-0e42-4a4a-9202-ee0a6443373b",
+      "centreName": "Daddy Day Care",
+      "eceId": "ece_1",
+      "eceName": "Alice Johnson",
+      "status": "Declined",
+      "createdAt": "2025-10-04T15:00:00.000Z",
+      "updatedAt": "2025-10-04T18:44:06.229Z",
+      "message": "Trial day at Daddy Day Care",
+      "date": "2025-10-09",
+      "startTime": "09:00",
+      "endTime": "12:00"
+    },
+    {
+      "id": "req_107",
+      "centreId": "8e41e846-0e42-4a4a-9202-ee0a6443373b",
+      "centreName": "Daddy Day Care",
+      "eceId": "ece_2",
+      "eceName": "Bob Martinez",
+      "status": "Pending",
+      "createdAt": "2025-10-04T15:10:00.000Z",
+      "updatedAt": "2025-10-04T15:10:00.000Z",
+      "message": "Evening babysitting request",
+      "date": "2025-10-10",
+      "startTime": "17:00",
+      "endTime": "21:00"
+    },
+    {
+      "id": "req_108",
+      "centreId": "8e41e846-0e42-4a4a-9202-ee0a6443373b",
+      "centreName": "Daddy Day Care",
+      "eceId": "ece_3",
+      "eceName": "Dani Nate",
+      "status": "Accepted",
+      "createdAt": "2025-10-02T14:00:00.000Z",
+      "updatedAt": "2025-10-03T09:00:00.000Z",
+      "message": "Accepted first shift at Daddy Day Care",
+      "date": "2025-10-05",
+      "startTime": "08:00",
+      "endTime": "16:00"
+    },
+    {
+      "id": "4aa4adc8-32b0-4caf-aca4-41af3eb7128b",
+      "centreId": "8e41e846-0e42-4a4a-9202-ee0a6443373b",
+      "eceId": "ece_3",
+      "centreName": "Daddy Day Care",
+      "eceName": "Dani Nate",
+      "status": "Accepted",
+      "createdAt": "2025-10-04T18:41:43.822Z",
+      "updatedAt": "2025-10-04T18:42:29.518Z",
+      "message": "Let's celebrate our app!",
+      "date": "2025-10-04",
+      "startTime": "19:00",
+      "endTime": "23:00"
     }
   ]
 }

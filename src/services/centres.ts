@@ -2,7 +2,7 @@ import { http } from "./api";
 
 export type Centre = {
   id: string;
-  name: string;       // db.json field - used for display
+  name: string;       
   email: string;
   password: string;
 };
