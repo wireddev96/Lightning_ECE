@@ -99,64 +99,72 @@ export default function ChildcareCentreDashboard() {
       <h1>Dashboard for {user.fullName}</h1>
 
       {/* --- Create Request Form --- */}
-      <form onSubmit={handleSendRequest} style={{ marginBottom: "20px" }}>
-        <label>
+      <form className="create-request" onSubmit={handleSendRequest} style={{ marginBottom: "20px" }}>
+        <fieldset className="create-request-fieldset">
+          <legend>Request an ECE</legend>
+
+        <label htmlFor="select-ECE">
           Select ECE:
-          <select
-            value={selectedEceId}
-            onChange={(e) => setSelectedEceId(e.target.value)}
-            required
-          >
-            <option value="">--Choose an ECE--</option>
-            {eces.map((e) => (
-              <option key={e.id} value={e.id}>
-                {e.fullName}
-              </option>
-            ))}
-          </select>
         </label>
+        <select name="select-ECE"
+          value={selectedEceId}
+          onChange={(e) => setSelectedEceId(e.target.value)}
+          required
+        >
+        <option value="">--Choose an ECE--</option>
+        {eces.map((e) => (
+          <option key={e.id} value={e.id}>
+            {e.fullName}
+        </option>
+        ))}
+        </select>
 
-        <label>
+        <label htmlFor="ece-request-message">
           Message:
-          <input
-            type="text"
-            value={message}
-            onChange={(e) => setMessage(e.target.value)}
-            required
-          />
         </label>
+        <input
+          name="ece-request-message"
+          type="text"
+          value={message}
+          onChange={(e) => setMessage(e.target.value)}
+          required
+          />
 
-        <label>
+        <label htmlFor="ece-request-date">
           Date:
-          <input
-            type="date"
-            value={date}
-            onChange={(e) => setDate(e.target.value)}
-            required
-          />
         </label>
+        <input
+          name="ece-request-date"
+          type="date"
+          value={date}
+          onChange={(e) => setDate(e.target.value)}
+          required
+          />
 
-        <label>
+        <label htmlFor="ece-request-start-time">
           Start Time:
-          <input
-            type="time"
-            value={startTime}
-            onChange={(e) => setStartTime(e.target.value)}
-            required
-          />
         </label>
+        <input
+          name="ece-request-start-time"
+          type="time"
+          value={startTime}
+          onChange={(e) => setStartTime(e.target.value)}
+          required
+          />
 
-        <label>
+        <label htmlFor="ece-request-end-time">
           End Time:
-          <input
-            type="time"
-            value={endTime}
-            onChange={(e) => setEndTime(e.target.value)}
-            required
-          />
         </label>
+        <input
+          name="ece-request-end-time"
+          type="time"
+          value={endTime}
+          onChange={(e) => setEndTime(e.target.value)}
+          required
+        />
 
-        <button type="submit">Send Request</button>
+        <button className="ece-request-button" type="submit">Send Request</button>
+        </fieldset>
       </form>
 
       {/* --- Filter --- */}

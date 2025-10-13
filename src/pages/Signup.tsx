@@ -54,7 +54,7 @@ export default function Signup() {
 
   return (
     <div className="flex justify-center items-center min-h-screen">
-      <form onSubmit={handleSubmit} className="bg-white p-6 rounded shadow-md w-80">
+      <form onSubmit={handleSubmit} className="submit-form bg-white p-6 rounded shadow-md w-80">
         <h2 className="text-2xl font-bold mb-4">Sign Up</h2>
 
         {error && <p className="text-red-500 mb-2">{error}</p>}

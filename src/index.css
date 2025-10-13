@@ -206,3 +206,35 @@ button:focus-visible {
   box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px,
               rgba(0, 0, 0, 0.06) 0px 2px 4px -1px; */
 }
+
+.create-request {
+  display: grid;
+  gap: 1rem;
+  justify-items: center;
+  /* border-style: double; */
+  /* border-width: 0.25rem; */
+  /* border-color: #0082ec; */
+  padding: 1rem;
+  border-radius: 1rem;
+}
+
+.create-request label {
+  display: grid;
+  gap: 1rem;
+}
+
+.submit-form {
+  display: grid;
+  gap: 1rem;
+  border-width: 0.25rem;
+  border-color: blue;
+  border-style: solid;
+  padding: 0.5rem 1rem;
+  border-radius: 1rem;
+}
+
+.create-request-fieldset {
+  display: grid;
+  gap: 0.5rem;
+}
+
